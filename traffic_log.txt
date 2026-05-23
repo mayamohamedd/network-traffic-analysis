@@ -1,0 +1,246 @@
+Network Traffic Analyzer Started
+============================================================
+[14:15:05] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 1
+[14:15:05] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 2
+[14:15:10] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 3
+[14:15:10] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 4
+[14:15:15] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 5
+[14:15:15] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 6
+[14:15:20] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 7
+[14:15:20] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 8
+[14:15:25] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 9
+[14:15:25] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 10
+[14:15:30] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 11
+[14:15:30] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 12
+[14:15:35] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 13
+[14:15:35] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 14
+[14:15:40] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 15
+[14:15:40] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 16
+[14:15:45] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 17
+[14:15:45] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 18
+[14:15:50] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 19
+[14:15:50] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 20
+[14:15:55] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 21
+[14:15:55] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 22
+[14:15:59] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 23
+[14:15:59] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 1
+[14:16:00] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 24
+[14:16:00] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 25
+[14:16:00] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 26
+[14:16:00] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 2
+[14:16:01] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 27
+[14:16:01] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 3
+[14:16:02] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 28
+[14:16:02] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 4
+[14:16:03] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 29
+[14:16:03] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 5
+[14:16:04] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 30
+[14:16:04] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 6
+[14:16:05] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 31
+[14:16:05] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 32
+[14:16:05] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 33
+[14:16:05] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 7
+[14:16:06] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 34
+[14:16:06] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 8
+[14:16:19] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 51
+[14:16:19] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 21
+[14:16:20] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 52
+[14:16:20] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 53
+[14:16:20] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 54
+[14:16:20] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 22
+[14:16:21] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 55
+[14:16:21] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 23
+[14:16:22] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 56
+[14:16:22] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 24
+[14:16:23] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 57
+[14:16:23] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 25
+[14:16:24] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 58
+[14:16:24] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 26
+[14:16:25] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 59
+[14:16:25] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 60
+[14:16:25] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 61
+[14:16:25] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 27
+[14:16:26] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 62
+[14:16:26] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 28
+[14:16:27] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 63
+[14:16:27] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 29
+[14:16:28] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 64
+[14:16:28] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 30
+[14:16:29] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 65
+[14:16:29] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 31
+[14:16:30] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 66
+[14:16:30] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 67
+[14:16:30] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 68
+[14:16:30] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 32
+[14:16:31] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 69
+[14:16:31] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 33
+[14:16:32] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 70
+[14:16:32] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 34
+[14:16:33] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 71
+[14:16:33] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 35
+[14:16:34] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 72
+[14:16:34] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 36
+[14:16:35] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 73
+[14:16:35] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 74
+[14:16:35] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 75
+[14:16:35] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 37
+[14:16:36] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 76
+[14:16:36] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 38
+[14:16:37] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 77
+[14:16:37] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 39
+[14:16:38] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 78
+[14:16:38] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 40
+[14:16:39] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 79
+[14:16:39] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 41
+[14:16:40] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 80
+[14:16:40] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 81
+[14:16:40] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 82
+[14:16:40] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 42
+[14:16:41] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 83
+[14:16:41] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 43
+[14:16:42] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 84
+[14:16:42] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 44
+[14:16:43] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 85
+[14:16:43] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 45
+[14:16:44] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 86
+[14:16:44] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 46
+[14:16:45] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 87
+[14:16:45] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 88
+[14:16:45] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 89
+[14:16:45] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 47
+[14:16:46] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 90
+[14:16:46] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 48
+[14:16:47] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 91
+[14:16:47] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 49
+[14:16:48] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 92
+[14:16:48] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 50
+[14:16:49] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 93
+[14:16:49] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 51
+[14:16:50] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 94
+[14:16:50] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 95
+[14:16:50] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 96
+[14:16:50] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 52
+[14:16:51] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 97
+[14:16:51] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 53
+[14:16:52] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 98
+[14:16:52] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 54
+[14:16:53] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 99
+[14:16:53] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 55
+[14:16:54] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 100
+[14:16:54] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 56
+[14:16:55] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 101
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:16:55] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 102
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:16:55] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 103
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:16:55] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 57
+[14:16:56] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 104
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:16:56] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 58
+[14:16:57] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 105
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:16:57] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 59
+[14:16:58] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 106
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:16:58] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 60
+[14:16:59] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 107
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:16:59] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 61
+[14:17:00] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 108
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:00] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 109
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:00] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 110
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:00] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 62
+[14:17:01] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 111
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:01] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 63
+[14:17:02] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 112
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:02] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 64
+[14:17:03] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 113
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:03] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 65
+[14:17:04] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 114
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:04] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 66
+[14:17:05] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 115
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:05] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 116
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:05] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 117
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:05] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 67
+[14:17:06] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 118
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:06] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 68
+[14:17:07] ICMP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 119
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:07] ICMP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 69
+[14:17:10] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 120
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:10] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 121
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:15] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 122
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:15] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 123
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:20] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 124
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:20] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 125
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:23] TCP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 126
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:23] TCP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 70
+[14:17:23] TCP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 127
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:24] TCP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 128
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:24] TCP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 71
+[14:17:24] TCP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 129
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:25] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 130
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:25] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 131
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:25] TCP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 132
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:25] TCP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 72
+[14:17:25] TCP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 133
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:26] TCP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 134
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:26] TCP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 73
+[14:17:26] TCP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 135
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:27] TCP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 136
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:27] TCP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 74
+[14:17:27] TCP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 137
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:28] TCP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 138
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:28] TCP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 75
+[14:17:28] TCP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 139
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:29] TCP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 140
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:29] TCP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 76
+[14:17:29] TCP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 141
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:30] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 142
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:30] UDP | 192.168.177.129 → 192.168.177.1 | Total from this IP: 143
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:30] TCP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 144
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:30] TCP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 77
+[14:17:30] TCP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 145
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:31] TCP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 146
+[WARNING] High traffic from 192.168.177.129 — possible attack!
+[14:17:31] TCP | 192.168.177.128 → 192.168.177.129 | Total from this IP: 78
+[14:17:31] TCP | 192.168.177.129 → 192.168.177.128 | Total from this IP: 147
+[WARNING] High traffic from 192.168.177.129 — possible attack!
